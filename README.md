@@ -65,22 +65,9 @@ Learning Toolbox** (for the KD-tree).
 
 ### Data
 
-Everything needed to run the project is included:
-
-- `data/boston_roads.*` and `data/boston_placenames.*`: roads and place names of Boston.
-  Source: MassGIS, Commonwealth of Massachusetts (see `data/boston_roads.txt`).
-- `data/projection.mat`: the map projection (NAD83, US survey feet) used to convert
-  coordinates to latitude/longitude.
-- `data/screenshot.pgw`: the world file that georeferences the map image.
-
-The map image itself (`data/screenshot.png`, a Google Maps screenshot) is **not
-included** for copyright reasons. Without it, the app shows the road map and all
-routing, tour and MST functions work; only the satellite overlay view is unavailable.
-To use the overlay, add your own map image of the same area as `data/screenshot.png`
-and adjust the control points for the world file at the top of `main.m`.
-
-On the first run, the derived data (road classes, adjacency matrices, KD-trees, tiles)
-is computed and saved to `mat/`. Later runs load it from there.
+Road and place-name data of Boston are included (source: MassGIS, Commonwealth of
+Massachusetts). The satellite background (a Google Maps screenshot) is not included
+for copyright reasons, so the overlay view is unavailable; everything else works.
 
 ### Run the app
 
