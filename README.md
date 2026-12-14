@@ -12,9 +12,6 @@ shapefile into a graph, finds shortest routes with A*, plans sightseeing tours a
 shows everything on a georeferenced map. A small app with buttons makes all functions
 usable without touching the code.
 
-The project was built in the 3rd semester of the B.Sc. Geodata Science at
-Hochschule München.
-
 ## Features
 
 - **Road network as a graph:** road segments from the shapefile become nodes
