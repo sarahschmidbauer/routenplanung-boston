@@ -44,8 +44,6 @@ the order of the stops; the circle marks the start.*
   in `init/`, not taken from a toolbox
 - Interactive app (`SimpleUI.m`) with buttons for routing, tours, MST, map view and
   colour coding
-- [`docs/concepts.md`](docs/concepts.md) explains the methods used (A* vs. Dijkstra,
-  world files, Laplacian matrix, KD-tree, shapefiles, map matching)
 
 ## Project structure
 
@@ -55,7 +53,7 @@ ui_main.m       starts the app
 SimpleUI.m      the app (buttons on the left, map on the right)
 init/           algorithms and helper functions
 data/           road and place-name shapefiles of Boston
-docs/           concepts and the route animation
+docs/           animations for this README
 ```
 
 ## Getting started
